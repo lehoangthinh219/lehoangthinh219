@@ -48,7 +48,7 @@ Software Engineering Student | Aspiring Frontend Developer
 
 ## 📂 Featured Projects
 
-### [Sports Center Management System (SCMS)](https://github.com/lehoangthinh219-ui/Sports-Center-Management-System)
+### [Sports Center Management System (SCMS)](https://github.com/lehoangthinh219/Sports-Center-Management-System)
 
 **University Team Project — SWP391**
 
@@ -72,7 +72,7 @@ Software Engineering Student | Aspiring Frontend Developer
 - Collaborated with team members on project development.
 
 **Technologies:** Java, JSP, Servlet, HTML, CSS, SQL Server
-[View Project Portfolio & Screenshots](https://github.com/lehoangthinh219-ui/Sports-Center-Management-System)
+[View Project Portfolio & Screenshots](https://github.com/lehoangthinh219/Sports-Center-Management-System)
 ---
 
 ## 📚 Currently Learning
@@ -101,7 +101,7 @@ Software Engineering Student | Aspiring Frontend Developer
 
 
 <!--
-**lehoangthinh219-ui/lehoangthinh219-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**lehoangthinh219/lehoangthinh219** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
